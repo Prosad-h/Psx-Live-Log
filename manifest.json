@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-07-21T18:29:19.916Z",
-  "head_hash": "bfb7ae629c204d512d56befb1e9984df44f6c2e3c24348447d3c68ec0fa2e5ac",
-  "seq_id": 33,
-  "total_records": 33,
+  "updated_at": "2026-12-07T14:34:13.210Z",
+  "head_hash": "5f444137d448aa6246fcbc2b54e5e387333d9022eb94f15cf07fe67666aea802",
+  "seq_id": 34,
+  "total_records": 34,
   "first_published_ts": "2026-07-06T17:02:42.948Z",
-  "last_published_ts": "2026-07-21T18:29:08.703Z",
+  "last_published_ts": "2026-12-07T14:34:06.362Z",
   "recent": [
     {
       "seq_id": 1,
@@ -302,6 +302,15 @@
       "sha": "9cfb12775faa4ce0fa79d9e05fc4c0c59570dc13",
       "hash": "bfb7ae629c204d512d56befb1e9984df44f6c2e3c24348447d3c68ec0fa2e5ac",
       "ts": "2026-07-21T18:29:08.703Z"
+    },
+    {
+      "seq_id": 34,
+      "type": "snapshot",
+      "asof": "2026-12-07",
+      "path": "snapshots/2026-12-07_s0034_snapshot.json",
+      "sha": "4fad43269742bebbf273cc12b0ab4aff50a4c418",
+      "hash": "5f444137d448aa6246fcbc2b54e5e387333d9022eb94f15cf07fe67666aea802",
+      "ts": "2026-12-07T14:34:06.362Z"
     }
   ],
   "verification": {
