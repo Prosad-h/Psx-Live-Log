@@ -1,0 +1,39 @@
+{
+  "seq_id": 34,
+  "type": "snapshot",
+  "asof": "2026-12-07",
+  "prev_hash": "bfb7ae629c204d512d56befb1e9984df44f6c2e3c24348447d3c68ec0fa2e5ac",
+  "app_ts": "2026-12-07T14:34:06.362Z",
+  "account_id": 3,
+  "account_name": "Champion",
+  "starting_pkr": 1000000,
+  "cash_pkr": 916,
+  "positions_value_pkr": 871806,
+  "total_equity_pkr": 872722,
+  "return_pct": -12.7278,
+  "unrealized_pnl_pkr": -122646,
+  "realized_pnl_pkr": -4632,
+  "positions_count": 25,
+  "ots_receipts": [
+    {
+      "calendar": "https://alice.btc.calendar.opentimestamps.org",
+      "receipt_b64": "8AglnDKzkldwWgjwEFfzu27n5vulWh/NKDU7dZEI8SBsDischICADusQrLEZs/8cTxnsoyou2L+2h5+AbW3LugjxBGsWw+DwCKFG0xwzaFxpAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
+      "submitted_at": "2026-12-07T14:34:09.195Z",
+      "bytes_len": 137
+    },
+    {
+      "calendar": "https://bob.btc.calendar.opentimestamps.org",
+      "receipt_b64": "8AgHG27EKGo4SQjwIAz3Vxvwy0LL0SDkg3eTBxgRlcqPqzmDF7p6gR2n2YZZCPAQ+6Vg5DUmI9hR/ZAnSGq5TgjxIDJAKAmw1aUcgXlG0GviLW3Xlaj0V11Y+v81+f1DGzJ7CPEgnXG/ffDLvy0ZmdgU4XonyMnOVX6aJEfm1AXCPPOchsQI8QRrFsPf8AinhYeOKzB2SwCD3+MNLvkMjiwraHR0cHM6Ly9ib2IuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZw==",
+      "submitted_at": "2026-12-07T14:34:08.709Z",
+      "bytes_len": 205
+    },
+    {
+      "calendar": "https://finney.calendar.eternitywall.com",
+      "receipt_b64": "8BAvhJ8sDwdtwMhSJAxmjx66CPEgCU5Vr5UKAzc1q3oJ7bZvY3hTY+RBZCqz2rIymrOzlEkI8QRrFsPf8Aj9GWJzysD/swCD3+MNLvkMjikoaHR0cHM6Ly9maW5uZXkuY2FsZW5kYXIuZXRlcm5pdHl3YWxsLmNvbQ==",
+      "submitted_at": "2026-12-07T14:34:08.505Z",
+      "bytes_len": 121
+    }
+  ],
+  "hash_rule": "sha256 of canonical JSON of this record MINUS the ots_receipts and hash_rule fields",
+  "ots_verify": "run `ots verify --digest 5f444137d448aa6246fcbc2b54e5e387333d9022eb94f15cf07fe67666aea802 <receipt.ots>` where the .ots file is one of the ots_receipts, base64-decoded to bytes"
+}
